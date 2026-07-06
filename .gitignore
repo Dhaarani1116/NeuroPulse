@@ -1,0 +1,20 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual Environment
+env/
+venv/
+.venv/
+ENV/
+
+# User database and local configs
+users.json
+.vscode/
+.idea/
+
+# Temporary generated or dataset files
+temp_demo.csv
+synthetic_iris_demo.csv
+synthetic_titanic_demo.csv
